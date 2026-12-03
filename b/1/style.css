@@ -1,0 +1,92 @@
+/* Night indigo, cream paper, gold. Everything is local: no web fonts or images from the internet. */
+@font-face{font-family:'AmiriQuran';src:url(fonts/AmiriQuran.ttf) format('truetype');font-display:block}
+
+:root{--bg:#f7f0dc;--card:#fffaec;--ink:#1d1a45;--mute:#5f5a78;--gold:#8a6414;--line:#e0d1a6;--bar:#1d1a45;--bar-ink:#f6efe0;--bar-gold:#f0cb6a;--hi:#f3e2ae;color-scheme:light;
+  --sat:var(--safe-area-inset-top,env(safe-area-inset-top,0px));--sab:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px))}
+:root[data-theme=dark]{--bg:#131033;--card:#1d1947;--ink:#f4ecd8;--mute:#b3abd0;--gold:#e9c063;--line:#342e6b;--bar:#0d0b26;--hi:#3d3576;color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:18px/1.7 "Noto Naskh Arabic","Noto Sans Arabic",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+button,a,select{cursor:pointer}
+:focus-visible{outline:3px solid var(--bar-gold);outline-offset:2px}
+[hidden]{display:none!important}
+
+#top{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;align-items:center;gap:6px;padding:calc(var(--sat) + 6px) 10px 6px;background:var(--bar);color:var(--bar-ink);border-bottom:2px solid var(--bar-gold)}
+#top h1{flex:1;margin:0;font-size:21px;color:var(--bar-gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#readTools{display:flex;gap:6px}
+.ic{min-width:48px;min-height:48px;border:1px solid transparent;border-radius:12px;background:transparent;padding:0 8px;font-size:20px;line-height:1}
+#top .ic,#player .ic{color:var(--bar-ink);border-color:#ffffff2e}
+
+main{max-width:760px;margin:0 auto;padding:calc(var(--sat) + 76px) 12px 120px}
+.note{text-align:center;color:var(--mute);margin:24px 8px}
+.err{color:#b3261e;font-weight:700}
+h2{font-size:20px;color:var(--gold);margin:20px 0 10px}
+
+#dock{position:fixed;inset:auto 0 0 0;z-index:5}
+#tabs{display:flex;background:var(--bar);border-top:2px solid var(--bar-gold);padding-bottom:var(--sab)}
+#tabs a{flex:1;display:flex;align-items:center;justify-content:center;min-height:58px;color:var(--bar-ink);text-decoration:none;font-size:16px}
+#tabs a.on{color:var(--bar-gold);font-weight:700;box-shadow:inset 0 3px 0 var(--bar-gold)}
+
+.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.item{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;text-align:right;text-decoration:none;color:var(--ink)}
+.item .n{flex:none;width:44px;height:44px;display:grid;place-items:center;position:relative;font-size:16px;color:var(--gold);font-weight:700}
+.item .n::before,.item .n::after{content:"";position:absolute;inset:7px;border:1.5px solid var(--gold);border-radius:3px;opacity:.75}
+.item .n::after{transform:rotate(45deg)}
+.item .t{flex:1}
+.item .t b{display:block;font-size:20px}
+.item .t small{color:var(--mute);font-size:14px}
+
+.resume{margin-bottom:12px;background:var(--bar);color:var(--bar-ink);border-color:var(--bar-gold)}
+.resume .t small{color:var(--bar-gold)}
+
+.searchbox{width:100%;min-height:54px;padding:8px 14px;border-radius:14px;border:1.5px solid var(--gold);background:var(--card);font-size:19px}
+.hit{display:block}
+.hit small{display:block;color:var(--gold);font-weight:700;font-size:15px}
+.hit .q{display:block;font-size:22px;line-height:2.2}
+.q,.mushaf,.bas{font-family:'AmiriQuran',serif;font-weight:400}
+
+.surahHead{text-align:center;margin:4px 0 8px;padding:10px;border:1.5px solid var(--gold);border-radius:14px;background:var(--card)}
+.surahHead b{display:block;font-size:24px;color:var(--gold)}
+.surahHead small{color:var(--mute)}
+.page{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 12px 14px}
+.bas{display:block;text-align:center;font-size:var(--fs,28px);line-height:2.4}
+.mushaf{margin:0;font-size:var(--fs,28px);line-height:2.4;text-align:justify;text-align-last:center;overflow-wrap:break-word}
+.ayah{border-radius:8px;cursor:pointer;scroll-margin-top:120px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ayah.marked .end{color:var(--gold);background:var(--hi);border-radius:50%}
+.ayah.sel,.ayah.target{background:var(--hi)}
+.end{color:var(--gold);white-space:nowrap}
+.pager{display:flex;gap:8px;margin-top:12px}
+.pager a{flex:1}
+
+.btn{min-height:48px;padding:6px 14px;border-radius:12px;border:1.5px solid var(--gold);background:var(--card);font-weight:700;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
+.btn.danger{border-color:#b3261e}
+
+#ayahBar{display:flex;align-items:center;gap:8px;padding:8px 10px;background:var(--card);border-top:2px solid var(--gold)}
+#ayahName{flex:1;font-weight:700}
+
+#player{background:var(--bar);color:var(--bar-ink);padding:6px 10px 4px;border-top:2px solid var(--bar-gold)}
+#player .row{display:flex;align-items:center;gap:8px;margin-bottom:6px;max-width:760px;margin-inline:auto}
+#voice{flex:1;min-height:48px;border-radius:12px;background:#ffffff14;color:var(--bar-ink);border:1px solid #ffffff2e;padding:0 8px;font-size:16px}
+#voice option{color:#1d1a45;background:#fff}
+#dl{background:transparent;color:var(--bar-ink);border-color:var(--bar-gold);font-size:14px;line-height:1.4;max-width:48%}
+.controls{direction:rtl}
+#player .ic.main{background:var(--bar-gold);color:#2a1d00;min-width:60px}
+.prog{flex:1;text-align:center;font-size:13px}
+.prog span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#seek{width:100%;height:28px;accent-color:var(--bar-gold)}
+#audioMsg{margin:0;text-align:center;font-size:14px;color:var(--bar-gold)}
+#audioMsg:empty{display:none}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.card a{color:var(--gold);font-weight:700;display:inline-block;padding:6px 0}
+.card.center{text-align:center}
+.radioBtn{width:96px;height:96px;border-radius:50%;border:3px solid var(--gold);background:var(--bar);color:var(--bar-gold);font-size:38px}
+pre{white-space:pre-wrap;direction:ltr;text-align:left;font-size:11px;line-height:1.5;color:var(--mute)}
+summary{min-height:44px;cursor:pointer}
+footer{text-align:center;color:var(--gold);font-weight:700;font-size:15px;margin:24px 0 8px}
+
+@media (max-width:360px){#top h1{font-size:17px}.ic{min-width:44px}}
+
+.nw{display:inline-block;white-space:nowrap}

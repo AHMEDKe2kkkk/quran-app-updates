@@ -1,0 +1,48 @@
+{
+    "files":  [
+                  {
+                      "path":  "app.js",
+                      "sha256":  "ea54648d0b66a294eec48f919a3ac2d9ca32953259450e3424b2bfcf686f8cc0",
+                      "type":  "text/javascript",
+                      "size":  23723
+                  },
+                  {
+                      "path":  "audio.json",
+                      "sha256":  "1b7a8824f16322fb290e262e093927636c304d560508e9ca3fec1e5687163e48",
+                      "type":  "application/json",
+                      "size":  3406
+                  },
+                  {
+                      "path":  "index.html",
+                      "sha256":  "19db841adce09b4ad8b2cb2a8a81eb473f1f70048473261f23e537256d379783",
+                      "type":  "text/html; charset=utf-8",
+                      "size":  2274
+                  },
+                  {
+                      "path":  "style.css",
+                      "sha256":  "f1bcad38b5fb5b4aed3d6b1fc65e23571ef8d0bbd94ff4d5d268a8afeaa7aa76",
+                      "type":  "text/css",
+                      "size":  6449
+                  },
+                  {
+                      "path":  "updater.js",
+                      "sha256":  "2934aebac7d64bbbf01b2cfda7314eceeea92afda3194644630c3929599ec72f",
+                      "type":  "text/javascript",
+                      "size":  2545
+                  },
+                  {
+                      "path":  "fonts/AmiriQuran.ttf",
+                      "sha256":  "e2a47644762d16bdfb6d33e0d8db8c6ff30beae84150ef5a705316bbd829455c",
+                      "type":  "font/ttf",
+                      "size":  136920
+                  },
+                  {
+                      "path":  "fonts/OFL.txt",
+                      "sha256":  "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22",
+                      "type":  "text/plain; charset=utf-8",
+                      "size":  4389
+                  }
+              ],
+    "build":  "1.0",
+    "version":  2
+}

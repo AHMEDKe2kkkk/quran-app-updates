@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>القرآن الكريم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="back" class="ic" aria-label="رجوع" hidden>→</button>
+  <h1 id="title">القرآن الكريم</h1>
+  <div id="readTools" hidden>
+    <button id="smaller" class="ic" aria-label="تصغير الخط">أ−</button>
+    <button id="bigger" class="ic" aria-label="تكبير الخط">أ+</button>
+  </div>
+  <button id="theme" class="ic" aria-label="الوضع الليلي أو النهاري">☾</button>
+  <button id="about" class="ic" aria-label="عن التطبيق">ⓘ</button>
+</header>
+
+<main id="view"><p class="note">جارٍ التحميل…</p></main>
+
+<div id="dock">
+  <div id="ayahBar" hidden>
+    <span id="ayahName"></span>
+    <button id="mark" class="btn"></button>
+    <button id="ayahClose" class="ic" aria-label="إغلاق">✕</button>
+  </div>
+
+  <section id="player" aria-label="التلاوة" hidden>
+    <div class="row">
+      <select id="voice" aria-label="القارئ"></select>
+      <button id="dl" class="btn"></button>
+    </div>
+    <div class="row controls">
+      <button id="prevS" class="ic" aria-label="السورة السابقة">⏭&#xFE0E;</button>
+      <button id="play" class="ic main" aria-label="تشغيل">▶&#xFE0E;</button>
+      <button id="nextS" class="ic" aria-label="السورة التالية">⏮&#xFE0E;</button>
+      <div class="prog">
+        <span id="now"></span>
+        <input id="seek" type="range" min="0" max="1000" value="0" aria-label="موضع التلاوة" dir="rtl">
+      </div>
+    </div>
+    <p id="audioMsg" role="status"></p>
+  </section>
+
+  <nav id="tabs">
+    <a data-tab="surahs" href="#/surahs">السور</a>
+    <a data-tab="juz" href="#/juz">الأجزاء</a>
+    <a data-tab="search" href="#/search">البحث</a>
+    <a data-tab="marks" href="#/marks">العلامات</a>
+    <a data-tab="radio" href="#/radio">الراديو</a>
+  </nav>
+</div>
+
+<script src="updater.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
