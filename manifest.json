@@ -2,9 +2,9 @@
     "files":  [
                   {
                       "path":  "app.js",
-                      "sha256":  "07cc898a4eafbec410f43763a1e8f218ec876b20fb2f77c1daa18dabd701bced",
+                      "sha256":  "ea54648d0b66a294eec48f919a3ac2d9ca32953259450e3424b2bfcf686f8cc0",
                       "type":  "text/javascript",
-                      "size":  23751
+                      "size":  23723
                   },
                   {
                       "path":  "audio.json",
@@ -44,5 +44,5 @@
                   }
               ],
     "build":  "1.0",
-    "version":  3
+    "version":  4
 }
