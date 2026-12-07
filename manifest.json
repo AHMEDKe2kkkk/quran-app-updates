@@ -2,9 +2,9 @@
     "files":  [
                   {
                       "path":  "app.js",
-                      "sha256":  "ea54648d0b66a294eec48f919a3ac2d9ca32953259450e3424b2bfcf686f8cc0",
+                      "sha256":  "4088e149247b0e9e94a14e1b7f762c516c1119ec57800d69c3f5a87498e838d3",
                       "type":  "text/javascript",
-                      "size":  23723
+                      "size":  23759
                   },
                   {
                       "path":  "audio.json",
@@ -14,15 +14,21 @@
                   },
                   {
                       "path":  "index.html",
-                      "sha256":  "19db841adce09b4ad8b2cb2a8a81eb473f1f70048473261f23e537256d379783",
+                      "sha256":  "3e527b5d89bc5821c81b2dccf0d09299146a29d90ed5673a4a0bf33747865152",
                       "type":  "text/html; charset=utf-8",
-                      "size":  2274
+                      "size":  2594
+                  },
+                  {
+                      "path":  "logo.webp",
+                      "sha256":  "590355f6f8da4a414ba2cddf870e8dc434a0c4d601f696402576329b1665241e",
+                      "type":  "image/webp",
+                      "size":  8560
                   },
                   {
                       "path":  "style.css",
-                      "sha256":  "f1bcad38b5fb5b4aed3d6b1fc65e23571ef8d0bbd94ff4d5d268a8afeaa7aa76",
+                      "sha256":  "6cb494b191ed5d376b2a1bea7fc6a66aeabd9691ede3eb1f5be8f4f4182ad2c9",
                       "type":  "text/css",
-                      "size":  6449
+                      "size":  6905
                   },
                   {
                       "path":  "updater.js",
@@ -44,5 +50,5 @@
                   }
               ],
     "build":  "1.0",
-    "version":  4
+    "version":  5
 }
