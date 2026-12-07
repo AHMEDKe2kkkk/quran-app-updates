@@ -60,7 +60,7 @@ let fontSize = store.get('fs', 28);
 function applyFont() { document.documentElement.style.setProperty('--fs', fontSize + 'px'); }
 function applyTheme(t) {
   document.documentElement.dataset.theme = t;
-  $('theme').textContent = t === 'dark' ? '☀︎' : '☾';
+  $('themeIcon').textContent = t === 'dark' ? '☀︎' : '☾';
 }
 let theme = store.get('theme', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 $('theme').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; store.set('theme', theme); applyTheme(theme); };
@@ -130,7 +130,7 @@ $('mark').onclick = () => {
 
 /* ---------- screens ---------- */
 const surahItem = (s, extra) => `<li><a class="item" href="#/s/${s.n}${extra ? '/' + extra.a : ''}"><span class="n">${num(extra ? extra.n : s.n)}</span><span class="t"><b>${extra ? 'الجزء ' + num(extra.n) : 'سورة ' + esc(s.name)}</b><small>${extra ? 'يبدأ من ' + esc(ref(s.n, extra.a)) : s.type + ' • آياتها ' + num(s.count)}</small></span></a></li>`;
-const footer = '<footer id="foot">صدقة جارية — Bird Eyes Digital AI Agency</footer>';
+const footer = '<footer id="foot"><span>صدقة جارية</span><span dir="ltr">Bird Eyes Digital AI Agency</span></footer>';
 
 const screens = {
   surahs() {
@@ -241,6 +241,7 @@ function route() {
   $('back').hidden = !(reading || tab === 'about');
   $('about').hidden = !!reading || tab === 'about';
   $('readTools').hidden = !reading;
+  $('logo').hidden = !!reading;
   $('tabs').hidden = !!reading;
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   window.scrollTo(0, 0);
